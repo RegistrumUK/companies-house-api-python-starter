@@ -81,6 +81,7 @@ Two things it handles that are easy to get wrong: a corporate owner's `company_n
 This repo is a thin, honest wrapper around the official CH API -- it doesn't hide any of the above, it just handles it correctly. If you'd rather not deal with iXBRL parsing, pagination loops, and your own caching layer at all, [Registrum](https://registrum.co.uk) sits on top of the same official data and returns:
 
 - Structured financials already parsed out of iXBRL, with a per-response `data_quality` block -- `completeness`, `fields_extracted`, `missing_fields`, `taxonomy_version` -- so you can see exactly how much of a filing was recovered rather than trusting it blindly, and a clear `unavailable_reason` when accounts are PDF-only
+- Figures from accounts filed as a scan: `?scanned=true` has them read from the page images with AI and labelled `scanned_pdf_ai` (trial, Accounts, Pro and Enterprise keys)
 - **ECCTA identity-verification status** per company, ahead of the 18 November 2026 deadline, with `pending` (deadline not yet passed) and `overdue` (deadline missed) as separate counters -- they are not the same thing, and treating verification as a boolean misreports most of the register during the transition
 - Director networks traversed to 2 degrees in one call
 - PSC / beneficial ownership decoded to plain English, including corporate chains walked up to the ultimate owners
