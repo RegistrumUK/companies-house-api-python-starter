@@ -8,6 +8,12 @@ A Python starter kit for the [UK Companies House REST API](https://developer.com
 
 One file, no framework, nothing to configure beyond an API key.
 
+## Do you need to build this?
+
+- **Names, officers, filing dates:** yes, use this kit. The official API is free and has all of it.
+- **Turnover, profit and balance sheets, accounts filed as scans, or owners traced through other companies:** you can write a parser, or call [Registrum](https://registrum.co.uk), which makes this kit.
+- **Not sure:** [when to build and when to call](https://registrum.co.uk/guides/build-or-buy-companies-house-accounts-parser) has a way to test both on the same companies.
+
 ## Get an API key
 
 Free, official, no credit card: [developer.company-information.service.gov.uk](https://developer.company-information.service.gov.uk). Register an application, generate a REST API key, and you're in -- usually approved within minutes.
